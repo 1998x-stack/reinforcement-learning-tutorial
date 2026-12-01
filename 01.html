@@ -163,7 +163,7 @@
     <main id="content" class="main-content">
         <h1>第一章：强化学习是什么</h1>
 
-<p>大家好，我是你们的讲师。在AI这行做了快十年，如果有人问我"什么方向最有意思"，我会毫不犹豫地说——强化学习。为什么？因为它最像人类的学习方式：尝试、犯错、调整、再尝试。今天这一章，咱们就来聊聊强化学习到底是什么，它和我们熟知的监督学习、无监督学习有什么不同。</p>
+<p>大家好，我是你们的讲师。如果有人问我"什么方向最有意思"，我会毫不犹豫地说——强化学习。为什么？因为它最像人类的学习方式：尝试、犯错、调整、再尝试。今天这一章，咱们就来聊聊强化学习到底是什么，它和我们熟知的监督学习、无监督学习有什么不同。</p>
 
 <h2>1.1 强化学习的直觉理解</h2>
 
@@ -334,7 +334,7 @@
 <p>我个人习惯把RL的发展分成三个阶段：<strong>表格方法时代</strong>（1990s-2012），算法都假设状态空间很小，可以存成一张表；<strong>深度RL时代</strong>（2013-2020），用神经网络来近似值函数和策略，DQN、PPO、SAC纷纷登场；<strong>大规模RL时代</strong>（2020至今），RL开始和LLM结合，应用规模从游戏拓展到通用AI对齐。</p>
 
 <div class="highlight">
-  <p><strong>一个有趣的转折</strong>：2013年DeepMind的DQN论文投到NeurIPS时，评审分数并不高。有个评审甚至写"用神经网络做RL早有人试过了，行不通"。结果这篇论文成了深度强化学习的开山之作。这说明什么？创新往往来自对旧想法的新视角。</p>
+  <p><strong>一个有趣的转折</strong>："用神经网络做RL"这个想法在1990年代就有人尝试过，一度被主流认为不实用；直到DQN把经验回放与目标网络这两件工程手段结合起来，才让深度强化学习真正跑通。这说明什么？创新往往来自对旧想法的新视角——旧方法卡住的地方，常常是配套工程还不成熟。</p>
 </div>
 
 <h2>1.4 强化学习的典型应用</h2>
@@ -347,7 +347,7 @@
   <li><strong>推荐系统</strong>：抖音、YouTube的推荐算法背后就有RL的影子——把用户的点击、停留、点赞当作奖励信号</li>
   <li><strong>自动驾驶</strong>：跟车、变道、路径规划——这些问题天然适合用RL建模</li>
   <li><strong>大语言模型对齐</strong>：RLHF让ChatGPT的输出更符合人类偏好——这是当前最火的应用方向</li>
-  <li><strong>芯片设计</strong>：Google用RL做芯片布局，将几周的人工设计缩短到几小时</li>
+  <li><strong>芯片设计</strong>：Google用RL做芯片（TPU）布局，论文报告布局时间可压缩到数小时量级（Mirhoseini et al., "A graph placement methodology for fast chip design", Nature 2021，引自该论文，未在本仓重算）</li>
   <li><strong>量化交易</strong>：用RL来学习交易策略，自动决定何时买入、卖出</li>
 </ul>
 
@@ -375,7 +375,7 @@
 </div>
 
 <p>好了，第一章的内容就到这里。了解了RL是什么之后，下一章我们补一补数学基础——概率论、线性代数和最优化，这些是理解贝尔曼方程和后续算法必不可少的前置知识。咱们下章见！</p>
-<p class="source-note">本章的智能体–环境交互框架与三类学习范式的对比参照 Sutton &amp; Barto《<a href="http://incompleteideas.net/book/the-book-2nd.html">Reinforcement Learning: An Introduction</a>》(第 2 版, 2018, MIT Press) 第 1 章。里程碑中的 DQN 结果来自 Mnih et al., “Human-level control through deep reinforcement learning”, <a href="https://doi.org/10.1038/nature14236">Nature 518: 529–533 (2015)</a>；AlphaGo 见 Silver et al., <a href="https://doi.org/10.1038/nature16961">Nature 529: 484–489 (2016)</a>。上述年份与事件为公开论文的通行说法，本章未逐条核对原始史料；图 1-1 与式 (1.1) 为教学示意，非某篇论文的插图。</p>
+<p class="source-note">本章的智能体–环境交互框架与三类学习范式的对比参照 Sutton &amp; Barto《<a href="http://incompleteideas.net/book/the-book-2nd.html">Reinforcement Learning: An Introduction</a>》(第 2 版, 2018, MIT Press) 第 1 章。里程碑中的 DQN 结果来自 Mnih et al., “Human-level control through deep reinforcement learning”, <a href="https://doi.org/10.1038/nature14236">Nature 518: 529–533 (2015)</a>；AlphaGo 见 Silver et al., <a href="https://doi.org/10.1038/nature16961">Nature 529: 484–489 (2016)</a>；芯片布局见 Mirhoseini et al., <a href="https://doi.org/10.1038/s41586-021-03517-z">Nature 594: 207–212 (2021)</a>，其耗时数字引自该论文，本章未复现。上述年份与事件为公开论文的通行说法，本章未逐条核对原始史料；图 1-1 与式 (1.1) 为教学示意，非某篇论文的插图。</p>
 
         <div class="footer-nav">
             <a href="index.html">← 返回目录</a>
